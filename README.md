@@ -201,3 +201,8 @@ runs both on Linux, macOS and the iOS simulator (`.github/workflows/swift-sdk.ym
 the simulator, `TEST_RUNNER_SIGNET_E2E` passes the folder through `xcodebuild test`. The
 simulator gives the Keychain only to tests inside an app, so there the Keychain test is
 skipped; macOS runs it.
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
