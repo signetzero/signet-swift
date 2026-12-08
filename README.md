@@ -1,6 +1,6 @@
 # Signet Swift SDK
 
-Licensing for Swift apps: Mac apps (with a Sparkle update feed), iOS apps, command-line
+[Signet](https://signetzero.com/) licensing for Swift apps: Mac apps (with a Sparkle update feed), iOS apps, command-line
 tools and servers. Activate a key, check it offline whenever you like, re-check it in
 the background, free the seat, and find updates.
 
